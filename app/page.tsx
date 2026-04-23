@@ -6,7 +6,7 @@ export default function Home() {
     <div className="flex flex-col lg:flex-row">
       <div className="lg:hidden mb-8 flex justify-center items-center gap-1.5">
         <Image
-          src="/images/facebook_logo.png"
+          src="/images/fb_logo.png"
           alt="Logo"
           width={60}
           height={60}
