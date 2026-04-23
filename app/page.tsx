@@ -16,7 +16,7 @@ export default function Home() {
         <div className="flex flex-col w-[330px] h-[510px] justify-between py-[40px] mx-[40px] gap-[80%]">
           <div  className="mb-8">
             <Image
-              src="/images/facebook_logo.png"
+              src="/images/fb_logo.png"
               alt="Logo"
               width={60}
               height={60}
